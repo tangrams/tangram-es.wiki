@@ -1,3 +1,8 @@
+## Requirements
+- Have Xcode installed
+- Have cocoapods installed
+- Have ownership privileges to update the cocoapods trunk spec
+## Steps
 1. Go into the Info.plist located at https://github.com/tangrams/tangram-es/blob/master/ios/framework/Info.plist and update the version tag for the release you're doing. Submit this as a PR for release.
 2. Once #1's PR merges, tag that commit with the same version.
 3. Build the iOS universal framework for release ( `make clean  && make ios-framework-universal RELEASE=1` ).
